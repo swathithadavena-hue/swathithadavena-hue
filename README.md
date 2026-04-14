@@ -40,7 +40,9 @@
 
 ### 🌐 Connect With Me  
 <p align="center">
-<a href="https://linkedin.com/in/swathithadavena">
+<a href="www.linkedin.com/in/
+swathi-thadavena-832638311
+">
 <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin" />
 </a>
 </p>
